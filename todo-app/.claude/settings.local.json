@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir frontend /s)",
+      "Bash(findstr tailwind)",
+      "Bash(dir \"frontend\\\\\" /s)",
+      "Bash(powershell \"Get-ChildItem -Path ./frontend -Recurse -Name ''*tailwind*''\")",
+      "Bash(npm install)",
+      "Bash(npm run dev)",
+      "Bash(npm run build)",
+      "Bash(npx next clean)",
+      "Bash(powershell \"Remove-Item -Recurse -Force .next\")",
+      "Bash(taskkill /f /im node.exe)",
+      "Bash(taskkill /F /IM node.exe)"
+    ]
+  }
+}
